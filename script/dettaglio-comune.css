@@ -203,6 +203,36 @@
     transform: translateY(0);
 }
 
+/* ========================= NUOVE =================================*/
+
+/* Stile per i testi interni degli overlay (senza iframe) */
+.testo-interno-overlay {
+    padding: 25px 30px;
+    overflow-y: auto;
+    text-align: left;
+    color: #222222;
+    font-size: 16px;
+    line-height: 1.65;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.testo-interno-overlay h3 {
+    color: #1e7e34;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.testo-interno-overlay p {
+    margin-bottom: 14px;
+}
+
+
+/* ========================= FINE NUOVE ============================*/
+
 .box-media {
     width: 100%;
     box-sizing: border-box;
