@@ -1,0 +1,123 @@
+/* ==========================================================
+   MALNATE.DOMANI - SEGNALAZIONI.CSS
+   ========================================================== */
+
+.schermata-segnalazioni {
+    min-height: 100vh;
+    background-color: #666666;
+    padding: 120px 20px 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testo-introduzione {
+    text-align: center;
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.testo-introduzione h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #ffffff;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.4);
+}
+
+.testo-introduzione p {
+    font-size: 17px;
+    color: #eeeeee;
+    line-height: 1.6;
+}
+
+/* RIQUADRO DEL MODULO */
+.contenitore-modulo {
+    width: 100%;
+    max-width: 680px;
+    background-color: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    padding: 35px 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.modulo-civico {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.gruppo-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.gruppo-campo label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.gruppo-campo input[type="text"],
+.gruppo-campo input[type="email"],
+.gruppo-campo textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #222222;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gruppo-campo input:focus,
+.gruppo-campo textarea:focus {
+    outline: none;
+    border-color: #28a745;
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.35);
+}
+
+/* CAMPO CARICAMENTO FILE */
+.campo-file {
+    background-color: rgba(0, 0, 0, 0.2);
+    color: #eeeeee;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px dashed rgba(255, 255, 255, 0.35);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* PULSANTE INVIA */
+.btn-invia-segnalazione {
+    margin-top: 10px;
+    background-color: #28a745;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-invia-segnalazione:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .contenitore-modulo {
+        padding: 25px 20px;
+    }
+    .testo-introduzione h1 {
+        font-size: 30px;
+    }
+}

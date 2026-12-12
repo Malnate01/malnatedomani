@@ -3,27 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conosci Malnate - Malnate.domani</title>
-    <!-- Stili globali e menu (File base.css) -->
-    <link rel="stylesheet" href="script/base.css">
-    <!-- Stile isolato per la nuova griglia a box quadrati -->
-    <link rel="stylesheet" href="script/malnate.css">
+    <title>Malnate.domani - Segnalazioni e Criticità</title>
+    <link rel="stylesheet" href="script/base.css?v=2">
+    <link rel="stylesheet" href="script/segnalazioni.css?v=2">
 </head>
 <body>
 
-    <!-- BARRA DI NAVIGAZIONE FISSA GLOBALE -->
-    <nav class="barra-menu">
-        <!-- Logo Originale -->
+    <!-- BARRA DI NAVIGAZIONE ORIZZONTALE FISSA CON HAMBURGER -->
+    <div class="barra-menu">
         <div class="logo">Malnate<span>.domani</span></div>
         
-        <!-- Pulsante Hamburger (attivato a 550px) -->
         <button class="hamburger" id="hamburger-trigger">
             <span></span>
             <span></span>
             <span></span>
         </button>
-        
-        <!-- Gruppo Pulsanti / Elenco Completo delle 6 Voci Ufficiali -->
+
         <ul class="gruppo-pulsanti" id="menu-principale">
             <li><a href="index.html" class="link-menu">Benvenuto</a></li>
             <li><a href="conosci-malnate.html" class="link-menu">Conosci Malnate</a></li>
@@ -32,22 +27,47 @@
             <li><a href="territorio.html" class="link-menu">Governare il Territorio</a></li>
             <li><a href="criticita.html" class="link-menu attivo">Criticità</a></li>
         </ul>
-    </nav>
+    </div>
 
-    <!-- STRUTTURA DELLA SCHERMATA -->
-    <main class="schermata malnate-schermata">
-        <header class="malnate-header">
-            <h1>CRITICITA'</h1>
-            <p>Le difficoltà e le proposte per sanare le ferite della nostra città</p>
-        </header>
+    <!-- CONTENUTO PRINCIPALE -->
+    <div class="schermata-segnalazioni">
+        
+        <div class="testo-introduzione">
+            <h1>📸 Segnala una Criticità o un'Idea</h1>
+            <p>Hai notato un problema sul territorio, un disservizio o vuoi proporre un miglioramento per Malnate? Compila il modulo qui sotto e allega una foto: nessuna registrazione richiesta.</p>
+        </div>
 
-        <!-- Griglia fluida iniettata dinamicamente da malnate.js -->
-        <section id="malnate-grid" class="malnate-grid"></section>
-    </main>
+        <!-- MODULO HTML CON CARICAMENTO IMMAGINE (COLLEGATO A FORMINIT) -->
+        <div class="contenitore-modulo">
+            <form action="https://forminit.com/f/7kwms16kr29" method="POST" enctype="multipart/form-data" class="modulo-civico">
 
-    <!-- Script globale per comportamento menu (File base.js) -->
+                
+                <div class="gruppo-campo">
+                    <label for="nome">Il tuo nome o quartiere (facoltativo)</label>
+                    <input type="text" id="nome" name="fi-sender-fullName" placeholder="Es. Mario Rossi - Zona Rovera">
+                </div>
+
+                <div class="gruppo-campo">
+                    <label for="email">La tua Email (se desideri una risposta)</label>
+                    <input type="email" id="email" name="fi-sender-email" placeholder="tuaemail@esempio.it">
+                </div>
+
+                <div class="gruppo-campo">
+                    <label for="messaggio">La tua segnalazione o commento *</label>
+                    <textarea id="messaggio" name="fi-text-message" rows="5" required placeholder="Descrivi qui il problema, il luogo esatto o la tua proposta..."></textarea>
+                </div>
+
+                <div class="gruppo-campo">
+                    <label for="foto">Allega una fotografia (JPG, PNG - facoltativo)</label>
+                    <input type="file" id="foto" name="fi-file-attachment" accept="image/*" class="campo-file">
+                </div>
+
+                <button type="submit" class="btn-invia-segnalazione">Invia Segnalazione</button>
+            </form>
+        </div>
+
+    </div>
+
     <script src="script/base.js"></script>
-    <!-- Script isolato per rendering della griglia macro-aree -->
-    <script src="script/malnate.js"></script>
 </body>
 </html>
