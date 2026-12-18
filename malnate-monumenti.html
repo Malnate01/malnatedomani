@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="it">
+<!-- *************   Questa pagina si apre all'interno di un IFRAME aperto a sua volta dalla pagina  dettaglio-malnate.html con scelta "Monumenti e Ville". Contiene testo con capitoli, paragrafi e dettagli  **************** -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monumenti e Ville</title>
+<!-- ******* poiché si usa il codice della pagina "ORIGINI e STORIA" rimane visibile e scritto "storia"  ******** -->   
+            <style>
+        /* Struttura base della lista */
+        .lista-storia {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .lista-storia li {
+            display: flex;
+            align-items: flex-start; /* Mantiene l'aggancio in alto */
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+        /* Contenitore dell'emoji o dell'immagine */
+        .lista-storia .elemento-visivo {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px; /* Altezza fissa per pareggiare il box dell'emoji */
+            font-size: 1.2rem;
+            /* Questo valore spinge l'icona esattamente al livello ribassato degli emoji */
+            margin-top: 5px; 
+        }
+        /* Regola specifica per l'immagine del ponte e le altre immagini della lista */
+        .lista-storia .elemento-visivo img {
+            width: 32px;
+            height: auto;
+            display: block; /* Impedisce al browser di applicare l'allineamento del testo di default */
+            /* Se serve abbassarla ancora di più rispetto agli emoji, aumenta questo valore (es. 3px o 4px) */
+            transform: translateY(12px); 
+        }
+        .testo-paragrafo {
+            margin: 0;
+            flex: 1;
+        }
+    </style>
+
+
+</head>
+<body style="font-size: 15px; background-color: rgba(0,0,0,0.65) !important; color: #ffffff !important; margin: 0; padding: 15px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6;">
+
+    <!-- Titolo Principale (Dimensioni corrette per overlay) -->
+    <h1 class="western" style="font-size: 22px; border-bottom: 2px solid #28a745; padding-bottom: 10px; margin-bottom: 20px; color: #ffffff;">
+        MONUMENTI e VILLE<br>
+        <span style="font-size: 14px; font-weight: normal; display: block; margin-top: 5px; color: #cccccc;">
+            Architetture Sacre, Dimore Storiche e Opere Ingegneristiche
+        </span>
+    </h1>
+
+    <p class="western" style="font-style: italic; margin-bottom: 25px; color: #dddddd;">
+        Un itinerario tra le testimonianze artistiche e architettoniche della città: dalle antiche chiese romaniche e i santuari ricchi di affreschi fino alle storiche dimore nobiliari e l'iconico "Pùn da fèer".
+    </p>
+
+    <!-- Macro-sezione 1 -->
+    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
+        Le Chiese
+    </h2>
+   <!-- <p class="western" style="margin-bottom: 15px;">
+        Il territorio sorge nella porzione collinare di Varese, caratterizzato da terrazzi alluvionali posti sulle sponde sinistre del torrente Lanza e del fiume Olona.
+    </p>-->
+    
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo">***</span>
+            <p class="testo-paragrafo"><strong>Chiesa Prepositurale di San Martino:</strong> • Attestata dal 1164, fu ampliata nel Seicento e ribaltata nell'asse nel 1912 (su disegno di don Enrico Locatelli). La facciata (1924-1927) e il nuovo campanile (1950-1956, il secondo più alto della zona dopo San Vittore a Varese) sono opera dell'architetto malnatese Gaetano Brusa. Conserva un soffitto a cassettoni del '500, affreschi di Baldassarre Verazzi e una Via Crucis in terracotta di Felice Mina (2012).</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">⚒️</span>
+            <p class="testo-paragrafo"><strong>La pietra molera e la puddinga:</strong> La collina si è formata nel Miocene ed è costituita da puddinga (conglomerato di ciottoli). Nella Valle del Lanza si è depositata una particolare formazione arenacea micacea, formatasi 25 milioni di anni fa e nota come pietra molera, storicamente estratta per l'edilizia e per le macine dei mulini.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">🦬</span>
+            <p class="testo-paragrafo"><strong>Le glaciazioni e il fossile di bisonte:</strong> Durante le glaciazioni, il clima locale era simile alla tundra polare. Nel 1959, in una cava di sabbia del paese, vennero portate alla luce le ossa fossili di un enorme bisonte antico (alto oltre due metri), probabilmente travolto da una piena preistorica del fiume.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">🥀</span>
+            <p class="testo-paragrafo"><strong>I terreni a Baraggia:</strong> Alla glaciazione di Mindel risalgono i terreni ricoperti da Löss (terriccio sabbioso-argilloso), scarsamente coltivabili, che hanno dato origine al toponimo locale di baraggie.</p>
+        </li>
+    </ul>
+
+
+    <!-- Macro-sezione 2 -->
+    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
+        Origini del Nome ed Etimologia
+    </h2>
+    <p class="western" style="margin-bottom: 15px;">
+        Il nome della città presenta una duplice interpretazione tra storicità e tradizione orale.
+    </p>
+
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo">👑</span>
+            <p class="testo-paragrafo"><strong>La leggenda longobarda:</strong> La tradizione popolare lega il nome a un'esclamazione della regina Teodolinda, che avrebbe definito malnati (furfanti) gli abitanti, oppure avrebbe descritto come mal-a-nà (malandare) il difficile passaggio del suo corteo stradale coperto di ramaglie.</p>
+        </li>
+        <li>
+            <!-- Qui inserisci l'immagine inserendola nella struttura flessibile per l'indentazione perfetta -->
+            <span class="elemento-visivo"><img src="immagini/roccia.png" alt="Roccia"></span>
+            <p class="testo-paragrafo"><strong>L'ipotesi etimologica celtica:</strong> Scientificamente, il prefisso Malna- deriva con molta probabilità da marna (la roccia argillosa ampiamente presente in zona), mentre il suffisso -ate indica il termine celtico contrada. L'unione definisce il significato di Contrada della Marna. Per altri studiosi il nome deriva dalla radice meln- ("profonda, voragine, abisso") per la sua posizione ai bordi di un'alta conca sull'Olona.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">📜</span>
+            <p class="testo-paragrafo"><strong>Le prime attestazioni scritte:</strong> Il toponimo è storicamente documentato a partire dall'XI secolo, comparendo prima come Melnate e, dal 1089, nella forma definitiva di Malnate. Nella mappa vaticana del 1581 appare storpiato in Malindo.</p>
+        </li>
+    </ul>
+
+
+        <!-- Macro-sezione 3 -->
+    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
+        Dalla Preistoria all'Epoca Romana
+    </h2>
+    <p class="western" style="margin-bottom: 15px;">
+        Le prime tracce di insediamenti stabili testimoniano la presenza di comunità strutturate già molti secoli prima di Cristo.
+    </p>
+
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo"><img src="immagini/celto.png" alt="I Celti"></span>
+            <p class="testo-paragrafo"><strong>Il villaggio celtico di Monte Morone:</strong> Tra il IV e il III secolo a.C., la zona di Monte Morone ospitò un villaggio popolato dai Galli Insubri, guerrieri organizzati in una società tribale gerarchica.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/spada.png" alt="Spada antropoide"></span>
+            <p class="testo-paragrafo"><strong>I reperti archeologici di Rogoredo:</strong> Nel 1903 vennero scoperte in località Rogoredo due antiche tombe celtiche a incinerazione. Quella maschile custodiva una rara spada antropoide, caratterizzata da un'ansa a forma umana. A Monte Morone si conserva inoltre una pietra rituale con incisioni a coppelle.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/tegole.png" alt="Frammenti epoca romana"></span>
+            <p class="testo-paragrafo"><strong>La dominazione romana:</strong> Le testimonianze romane includono la pianta ortogonale del centro storico e alcuni frammenti di tegole ritrovati negli anni Trenta a Monte Morone.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/castelasc.png" alt="Torre avvistamento"></span>
+            <p class="testo-paragrafo"><strong>Il sistema difensivo del castelasc:</strong> Nel IV secolo d.C., per contrastare le invasioni barbariche, Roma edificò una linea di fortificazioni subalpine. A Malnate sorse un presidio militare sopraelevato per controllare la valle del Lanza, chiamato localmente castelasc, di cui rimangono una cisterna interrata e la base della torre, successivamente riadattata a campanile della chiesa di Monte Morone.</p>
+        </li>
+    </ul>
+
+
+    <!-- Macro-sezione 4 -->
+    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
+        Il Medioevo e il Feudalesimo
+    </h2>
+
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo">👸</span>
+            <p class="testo-paragrafo"><strong>L'epoca longobarda:</strong> A partire dal VI secolo d.C., il territorio passò sotto il controllo dei Longobardi. In seguito alla conversione dall'arianesimo promossa dalla regina Teodolinda, sorsero numerosi edifici religiosi dedicati a Maria, tra cui la chiesetta di Monte Morone, intitolata alla Madonna della Cintola in segno di protezione della fortezza.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">🦅</span>
+            <p class="testo-paragrafo"><strong>Il passaggio ai Franchi:</strong> Nel IX secolo i Longobardi vennero sottomessi dai Franchi, integrando la zona nel Sacro Romano Impero.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">🗞</span>
+            <p class="testo-paragrafo"><strong>La nascita del Comune:</strong> Documenti storici indicano che Malnate era già organizzata in forma di Comune rurale intorno al 1100. La primissima menzione scritta in un atto ufficiale risale a un contratto di vendita del 1132. Nel 1141 il borgo era già dotato di un proprio sistema pubblico di pesi, strade e botteghe.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo">🕍</span>
+            <p class="testo-paragrafo"><strong>Il legame con il Monastero di Ganna:</strong> Nel Medioevo, il Monastero di San Gemolo di Ganna deteneva vaste proprietà nel territorio malnatese (tra cui la Possessione granda e il nucleo di Rovera), cedute nel 1556 all'Ospedale Maggiore di Milano.</p>
+        </li>
+    </ul>
+
+
+    <!-- Macro-sezione 5 -->
+    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
+        Dal Ducato di Milano al Risorgimento
+    </h2>
+
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo"><img src="immagini/capo.png" alt="Capi Famiglia"></span>
+            <p class="testo-paragrafo"><strong>L'amministrazione dei capifamiglia:</strong> Dal 1395 Malnate entrò a far parte del Ducato di Milano. Il paese era gestito da consoli e sindaci, ma le decisioni principali venivano prese dall'assemblea dei capi famiglia, convocata in piazza dal suono della campana.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/svizzero.png" alt="Truppe svizzere"></span>
+            <p class="testo-paragrafo"><strong>Il passaggio dei soldati svizzeri:</strong> Nel 1511 la zona subì gravi danneggiamenti e saccheggi da parte delle truppe svizzere del cardinale Matteo Schiner, che si erano acquartierate a Monte Morone prima della storica battaglia di Marignano.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/catasto.png" alt="Catasto Teresiano"></span>
+            <p class="testo-paragrafo"><strong>Il Catasto Teresiano (1760):</strong> Sotto la dominazione austriaca, l'attivazione del Catasto nel 1760 portò a un'importante riforma amministrativa. A Malnate vennero aggregati il Comune rurale di San Salvatore e il comunetto di Monte Morone, assumendo la denominazione ufficiale di Comune di Malnate con Monte Morone e San Salvatore.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/garibaldino.png" alt="Cacciatori d'Italia"></span>
+            <p class="testo-paragrafo"><strong>Le Guerre d'Indipendenza:</strong> Il 26 maggio 1859, le località della Folla e di San Salvatore divennero il teatro cruento della Battaglia di Varese, dove i Cacciatori delle Alpi di Giuseppe Garibaldi sconfissero le truppe austriache del generale Urban.</p>
+        </li>
+    </ul>
+
+
+    <!-- Macro-sezione 6 -->
+    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
+        Epoca Moderna e Contemporanea
+    </h2>
+
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo"><img src="immagini/ponte.png" alt="Il Ponte di ferro" style="width: 40px !important; height: auto;"></span>
+            <p class="testo-paragrafo"><strong>Le grandi opere infrastrutturali:</strong> Tra il 1883 e il 1885 venne costruito l'imponente Ponte di Ferro per collegare la linea ferroviaria verso Varese. Nel 1928 la struttura metallica fu sostituita dall'attuale e monumentale viadotto in calcestruzzo, che occupa una posizione centrale nello stemma del Comune.</p> 
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/provincia.png" alt="Provincia di Varese"></span>
+            <p class="testo-paragrafo"><strong>La nascita della Provincia di Varese:</strong> Con la riforma dei confini del 1927, Malnate si staccò dalla provincia di Como per entrare nella neonata provincia di Varese. Nello stesso anno, il regio decreto soppresse il limitrofo Comune di Gurone, accorpandolo definitivamente a Malnate a partire dal 4 gennaio 1928.</p>
+        </li>
+        <li>
+            <span class="elemento-visivo"><img src="immagini/citta.png" alt="Città di Malnate"></span>
+            <p class="testo-paragrafo"><strong>Il riconoscimento a Città:</strong> Dopo aver superato i 16.500 abitanti suddivisi nelle storiche frazioni (San Salvatore, Gurone, Folla e Rovera), il 20 gennaio 2016 il Presidente della Repubblica ha conferito ufficialmente a Malnate il titolo onorifico di Città.</p>
+        </li>
+    </ul>
+<div>		    
+</div>
+
+</body>
+</html>
+
