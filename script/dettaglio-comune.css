@@ -203,35 +203,58 @@
     transform: translateY(0);
 }
 
-/* ========================= NUOVE =================================*/
+/* ========================= NUOVE (AGGIORNATE STILE MALNATE) ========================= */
 
 /* Stile per i testi interni degli overlay (senza iframe) */
 .testo-interno-overlay {
-    padding: 25px 30px;
+    padding: 30px 35px;
     overflow-y: auto;
     text-align: left;
-    color: #222222;
+    color: #f0f0f0;
     font-size: 16px;
     line-height: 1.65;
     width: 100%;
-    height: 100%;
     box-sizing: border-box;
-    background-color: #ffffff;
+    background-color: rgba(45, 45, 45, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
 .testo-interno-overlay h3 {
-    color: #1e7e34;
+    color: #ffffff;
     margin-top: 0;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    border-bottom: 2px solid #28a745;
+}
+
+.testo-interno-overlay p,
+.testo-interno-overlay .focus-text {
+    color: #e6e6e6;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.testo-interno-overlay ul,
+.testo-interno-overlay .punti-chiave {
+    color: #e6e6e6;
+    padding-left: 22px;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.testo-interno-overlay li {
     margin-bottom: 12px;
-    font-size: 19px;
 }
 
-.testo-interno-overlay p {
-    margin-bottom: 14px;
+.testo-interno-overlay strong {
+    color: #ffffff;
 }
 
-
-/* ========================= FINE NUOVE ============================*/
+/* ========================= FINE NUOVE ============================ */
 
 .box-media {
     width: 100%;
@@ -252,5 +275,6 @@
 @media (max-width: 768px) {
     .overlay-finestra { padding: 30px 15px; }
     .overlay-finestra h2 { font-size: 22px; }
+    .testo-interno-overlay { padding: 20px; }
     .box-media iframe { height: 400px; }
 }
