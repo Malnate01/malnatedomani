@@ -85,3 +85,13 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 });
+
+    // -----------------------------------------------------------------
+    // 4. CHIUSURA UNIVERSALE DI FILMATI e SONORO .MP4
+    // -----------------------------------------------------------------
+
+const iframe = pannello.querySelector("iframe");
+if (iframe) {
+    iframe.src = iframe.src; // Ricarica l'iframe e blocca istantaneamente qualsiasi video/audio al suo interno
+}
+
