@@ -51,14 +51,14 @@
 
 /* L'iframe si adatta al millimetro al suo contenitore, eliminando gli spazi neri vuoti
 			QUESTE QUI NON SERVONO PIU' - Eliminato l'IFRAME */
-/*.mio-iframe-interno {
+mio-iframe-interno {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: auto;
     border: none;
-}*/
+}
 
 /* Su PC limitiamo la larghezza del contenitore al 50% per non farlo diventare gigantesco */
 @media (min-width: 768px) {
@@ -81,7 +81,7 @@
 		<!-- Contenitore per centrare e distanziare  -->
 <!-- Contenitore nativo per il video: massima compatibilità desktop e mobile -->
 <div class="video-wrapper">
-    <video class="mio-iframe-interno" controls preload="metadata" playsinline>
+    <video class="mio-iframe-interno" controls preload="metadata" playsinline width: 100%; height: auto;>
         <source src="immagini/cave-molera.mp4" type="video/mp4">
         Il tuo browser non supporta la riproduzione di questo video.
     </video>
