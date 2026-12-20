@@ -40,25 +40,24 @@
        
 /* Il contenitore si fa carico delle proporzioni (in questo caso circa 4:3 o un 1:1 ammorbidito) */
 .video-wrapper {
-    position: relative;
-    max-width: 100%; /* Evita che resti piccolo se c'è una regola globale */
+    position: static !important;
     width: 100%;
-    padding-bottom: 75%; /* Proporzione 4:3. Se il video è un quadrato perfetto, usa 100% */
-    height: 0;
-    margin: 20px auto;
-    overflow: hidden;
+    max-width: 480px; /* <-- CAMBIA QUESTO NUMERO (es. 400px, 500px, 550px) per scegliere la grandezza esatta */
+    height: auto !important;
+    padding: 0 !important;
+    margin: 25px auto; /* Centra il video e crea spazio sopra e sotto */
 }
 
 /* L'iframe si adatta al millimetro al suo contenitore, eliminando gli spazi neri vuoti*/
 
 .mio-iframe-interno {
-    position: absolute;
-    top: 0;
-    left: 0;
+    position: static !important;
+    display: block;
     width: 100%;
-    max-width: 100% !important;
-    height: 100%;
-    border: 0;
+    height: auto !important;
+    border-radius: 8px;
+    background-color: #000000;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
 }
 
 
