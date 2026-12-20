@@ -1,135 +1,171 @@
 <!DOCTYPE html>
 <html lang="it">
-<!-- *************   Questa pagina si apre all'interno di un IFRAME aperto a sua volta dalla pagina  dettaglio-malnate.html con scelta "Monumenti e Ville". Contiene testo con capitoli, paragrafi e dettagli  **************** -->
+<!-- Questa pagina si apre all'interno di un IFRAME dalla pagina dettaglio-malnate.html (scelta "Monumenti e Ville") -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Monumenti e Ville</title>
-<!-- ******* poiché si usa il codice della pagina "ORIGINI e STORIA" rimane visibile e scritto "storia"  ******** -->   
-            <style>
-        /* Struttura base della lista */
+    <title>Monumenti e Ville - Malnate.domani</title>
+    <style>
+        body {
+            font-size: 15px;
+            background-color: rgba(0, 0, 0, 0.65);
+            color: #ffffff;
+            margin: 0;
+            padding: 15px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 22px;
+            border-bottom: 2px solid #28a745;
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        h1 span {
+            font-size: 14px;
+            font-weight: normal;
+            display: block;
+            margin-top: 5px;
+            color: #cccccc;
+        }
+
+        h2 {
+            font-size: 17px;
+            color: #ffffff;
+            margin-top: 28px;
+            margin-bottom: 15px;
+            border-left: 3px solid #28a745;
+            padding-left: 10px;
+        }
+
+        .focus-text {
+            font-style: italic;
+            margin-bottom: 25px;
+            color: #dddddd;
+        }
+
+        /* Lista principale con icone */
         .lista-storia {
             list-style: none;
             padding: 0;
             margin: 0;
         }
+
         .lista-storia li {
             display: flex;
-            align-items: flex-start; /* Mantiene l'aggancio in alto */
+            align-items: flex-start;
             gap: 12px;
             margin-bottom: 18px;
         }
-        /* Contenitore dell'emoji o dell'immagine */
-        .lista-storia .elemento-visivo {
+
+        .elemento-visivo {
             flex-shrink: 0;
             display: flex;
             align-items: center;
             justify-content: center;
             width: 32px;
-            height: 32px; /* Altezza fissa per pareggiare il box dell'emoji */
+            height: 32px;
             font-size: 1.2rem;
-            /* Questo valore spinge l'icona esattamente al livello ribassato degli emoji */
-            margin-top: 5px; 
+            margin-top: 2px;
         }
-        /* Regola specifica per l'immagine del ponte e le altre immagini della lista */
-        .lista-storia .elemento-visivo img {
-            width: 32px;
-            height: auto;
-            display: block; /* Impedisce al browser di applicare l'allineamento del testo di default */
-            /* Se serve abbassarla ancora di più rispetto agli emoji, aumenta questo valore (es. 3px o 4px) */
-            transform: translateY(12px); 
-        }
+
         .testo-paragrafo {
             margin: 0;
             flex: 1;
+            text-align: justify;
         }
     </style>
-
-
 </head>
-<body style="font-size: 15px; background-color: rgba(0,0,0,0.65) !important; color: #ffffff !important; margin: 0; padding: 15px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6;">
+<body>
 
-    <!-- Titolo Principale (Dimensioni corrette per overlay) -->
-    <h1 class="western" style="font-size: 22px; border-bottom: 2px solid #28a745; padding-bottom: 10px; margin-bottom: 20px; color: #ffffff;">
-        ARTE E ARCHITETTURA NEI SECOLI<br>
-        <span style="font-size: 14px; font-weight: normal; display: block; margin-top: 5px; color: #cccccc;">
-            Architetture Sacre, Dimore Storiche e Opere Ingegneristiche
-        </span>
+    <!-- TITOLO PRINCIPALE -->
+    <h1>
+        ARTE E ARCHITETTURA NEI SECOLI
+        <span>Architetture Sacre, Dimore Storiche e Opere Ingegneristiche</span>
     </h1>
 
-    <p class="western" style="font-style: italic; margin-bottom: 25px; color: #dddddd;">
+    <p class="focus-text">
         Un itinerario tra le testimonianze artistiche e architettoniche della città: dalle antiche chiese romaniche e i santuari ricchi di affreschi fino alle storiche dimore nobiliari e l'iconico "Pùn da fèer".
     </p>
 
-    <!-- Macro-sezione 1 -->
-    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
-        Le Chiese
-    </h2>
-   <!-- <p class="western" style="margin-bottom: 15px;">
-        Il territorio sorge nella porzione collinare di Varese, caratterizzato da terrazzi alluvionali posti sulle sponde sinistre del torrente Lanza e del fiume Olona.
-    </p>-->
-    
+    <!-- SEZIONE 1: LE CHIESE -->
+    <h2>Le Chiese</h2>
     <ul class="lista-storia">
         <li>
-            <span class="elemento-visivo">***</span>
-            <p class="testo-paragrafo"><strong>Chiesa Prepositurale di San Martino:</strong> Attestata dal 1164, fu ampliata nel Seicento e ribaltata nell'asse nel 1912 (su disegno di don Enrico Locatelli). La facciata (1924-1927) e il nuovo campanile (1950-1956, il secondo più alto della zona dopo San Vittore a Varese) sono opera dell'architetto malnatese Gaetano Brusa. Conserva un soffitto a cassettoni del '500, affreschi di Baldassarre Verazzi e una Via Crucis in terracotta di Felice Mina (2012).</p>
+            <span class="elemento-visivo">⛪</span>
+            <p class="testo-paragrafo">
+                <strong>Chiesa Prepositurale di San Martino:</strong> Attestata dal 1164, fu ampliata nel Seicento e ribaltata nell'asse nel 1912 (su disegno di don Enrico Locatelli). La facciata (1924-1927) e il nuovo campanile (1950-1956, il secondo più alto della zona dopo San Vittore a Varese) sono opera dell'architetto malnatese Gaetano Brusa. Conserva un soffitto a cassettoni del '500, affreschi di Baldassarre Verazzi e una Via Crucis in terracotta di Felice Mina (2012).
+            </p>
         </li>
         <li>
-            <span class="elemento-visivo">***</span>
-            <p class="testo-paragrafo"><strong> Chiesa di San Matteo:</strong> La più antica di Malnate (anno 1000 circa), nata in stile romanico con pietre locali a guardia della valle. Custodisce affreschi del '400 e '500 (tra cui la Madonna del Latte, San Lucio, Santa Liberata).</p>
+            <span class="elemento-visivo">🏛️</span>
+            <p class="testo-paragrafo">
+                <strong>Chiesa di San Matteo:</strong> La più antica di Malnate (anno 1000 circa), nata in stile romanico con pietre locali a guardia della valle. Custodisce affreschi del '400 e '500 (tra cui la Madonna del Latte, San Lucio, Santa Liberata).
+            </p>
         </li>
         <li>
-            <span class="elemento-visivo">***</span>
-            <p class="testo-paragrafo"><strong>Santuario di Santa Maria Annunciata / Madonna della Cintola (Monte Morone):</strong> Di origine longobarda, ampliata nel '600, ospita affreschi cinque-seicenteschi e una statua lignea della Vergine col Bambino del 1520 circa (attribuita ad Andrea da Milano / Antonio da Saronno). </p>
+            <span class="elemento-visivo">⛰️</span>
+            <p class="testo-paragrafo">
+                <strong>Santuario di Santa Maria Annunciata / Madonna della Cintola (Monte Morone):</strong> Di origine longobarda, ampliata nel '600, ospita affreschi cinque-seicenteschi e una statua lignea della Vergine col Bambino del 1520 circa (attribuita ad Andrea da Milano / Antonio da Saronno).
+            </p>
         </li>
         <li>
-            <span class="elemento-visivo">***</span>
-            <p class="testo-paragrafo"><strong>Cappella di San Rocco:</strong> Eretta tra il 1529 e il 1534 nella piazza del nucleo antico, conserva un affresco cinquecentesco (Sposalizio mistico di Santa Caterina da Siena, scuola di Masolino) sopra l'altare in pietra.</p>
+            <span class="elemento-visivo">🎨</span>
+            <p class="testo-paragrafo">
+                <strong>Cappella di San Rocco:</strong> Eretta tra il 1529 e il 1534 nella piazza del nucleo antico, conserva un affresco cinquecentesco (Sposalizio mistico di Santa Caterina da Siena, scuola di Masolino) sopra l'altare in pietra.
+            </p>
         </li>
     </ul>
 
-
-    <!-- Macro-sezione 2 -->
-    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
-        Altre Chiese delle Frazioni:
-    </h2>
-    <!--<p class="western" style="margin-bottom: 15px;">
-        Il nome della città presenta una duplice interpretazione tra storicità e tradizione orale.
-    </p>-->
-
+    <!-- SEZIONE 2: ALTRE CHIESE DELLE FRAZIONI -->
+    <h2>Altre Chiese delle Frazioni</h2>
     <ul class="lista-storia">
-        
         <li>
-            <!-- Qui inserisci l'immagine inserendola nella struttura flessibile per l'indentazione perfetta -->
-            <span class="elemento-visivo">***</span>
-            <p class="testo-paragrafo"><strong> 
-	 Chiesa di San Carlo (Rovera):</strong> Costruita nel XVII secolo al posto dell'antica cappella di San Gemolo per volere di Carlo Borromeo.<br>
-	 <strong>Chiesetta di Sant'Anna (Gurone):</strong> Gioiello rurale settecentesco nel borgo dei mulini, con pala d'altare di Francesco Antonio Giovannini.<br>
-	 <strong>Parrocchiale di San Lorenzo e Cappella di Santa Rita (Gurone):</strong> La parrocchia risale al 1747 (dell'antica chiesa resta il campanile, affiancato dall'edificio moderno). Santa Rita è stata consacrata nel 2009.<br>
-	 <strong>Parrocchiale della SS. Trinità (San Salvatore):</strong> Origini quattrocentesche, eretta a parrocchia nel 1956 da Mons. Montini (futuro Paolo VI).
-</p>
+            <span class="elemento-visivo">🏘️</span>
+            <p class="testo-paragrafo">
+                <strong>Chiesa di San Carlo (Rovera):</strong> Costruita nel XVII secolo al posto dell'antica cappella di San Gemolo per volere di Carlo Borromeo.
+            </p>
         </li>
-        
+        <li>
+            <span class="elemento-visivo">🌾</span>
+            <p class="testo-paragrafo">
+                <strong>Chiesetta di Sant'Anna (Gurone):</strong> Gioiello rurale settecentesco nel borgo dei mulini, con pala d'altare di Francesco Antonio Giovannini.
+            </p>
+        </li>
+        <li>
+            <span class="elemento-visivo">🔔</span>
+            <p class="testo-paragrafo">
+                <strong>Parrocchiale di San Lorenzo e Cappella di Santa Rita (Gurone):</strong> La parrocchia risale al 1747 (dell'antica chiesa resta il campanile, affiancato dall'edificio moderno). Santa Rita è stata consacrata nel 2009.
+            </p>
+        </li>
+        <li>
+            <span class="elemento-visivo">✝️</span>
+            <p class="testo-paragrafo">
+                <strong>Parrocchiale della SS. Trinità (San Salvatore):</strong> Origini quattrocentesche, eretta a parrocchia nel 1956 da Mons. Montini (futuro Paolo VI).
+            </p>
+        </li>
     </ul>
 
-
-        <!-- Macro-sezione 3 -->
-    <h2 class="western" style="font-size: 17px; color: #ffffff; margin-top: 25px; margin-bottom: 15px;">
-        Ville e monumenti
-    </h2>
-
+    <!-- SEZIONE 3: VILLE E MONUMENTI -->
+    <h2>Ville e Monumenti</h2>
     <ul class="lista-storia">
         <li>
-            <span class="elemento-visivo">***</span>
-            <p class="testo-paragrafo"><strong>Villa Toselli (Centro S. Maria al Monte - Don Gnocchi):</strong> Villa padronale di fine '800 (già Villa Brambati), donata nel 1942 dall'industriale ferroviario Carlo Toselli a Monsignor Domenico Garrone per assistere gli anziani. Dal 1992 è gestita dalla Fondazione Don Gnocchi ed è oggi il principale polo socio-sanitario e riabilitativo della città.</p>
-</li>
-<li>
-<span class="elemento-visivo">***</span>
-<p class="testo-paragrafo"><strong>Il "Pùn da fèer" (Ponte di Ferro):</strong> Simbolo ingegneristico della valle. L'originale viadotto metallico progettato da Alfredo Cottrau (lungo 220 m, alto 59 m) fu inaugurato l'11 aprile 1885 sulla linea Como-Varese-Laveno. Tra il 1927 e il 1928 fu sostituito dall'attuale ponte ad archi in calcestruzzo (205 m di lunghezza per 53,30 m di altezza).
-</p>
+            <span class="elemento-visivo">🏰</span>
+            <p class="testo-paragrafo">
+                <strong>Villa Toselli (Centro S. Maria al Monte - Don Gnocchi):</strong> Villa padronale di fine '800 (già Villa Brambati), donata nel 1942 dall'industriale ferroviario Carlo Toselli a Monsignor Domenico Garrone per assistere gli anziani. Dal 1992 è gestita dalla Fondazione Don Gnocchi ed è oggi il principale polo socio-sanitario e riabilitativo della città.
+            </p>
         </li>
-</ul>
-        
+        <li>
+            <span class="elemento-visivo">🌉</span>
+            <p class="testo-paragrafo">
+                <strong>Il "Pùn da fèer" (Ponte di Ferro):</strong> Simbolo ingegneristico della valle. L'originale viadotto metallico progettato da Alfredo Cottrau (lungo 220 m, alto 59 m) fu inaugurato l'11 aprile 1885 sulla linea Como-Varese-Laveno. Tra il 1927 e il 1928 fu sostituito dall'attuale ponte ad archi in calcestruzzo (205 m di lunghezza per 53,30 m di altezza).
+            </p>
+        </li>
+    </ul>
 
 </body>
 </html>
