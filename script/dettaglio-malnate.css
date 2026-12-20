@@ -4,7 +4,7 @@
 
 /* CONTENITORE STRUTTURALE (Eredita il font e il body da base.css) */
 .schermata-amministrazione {
-    min-height: 150vh;
+    min-height: 100vh;
     padding: 120px 20px 60px 20px;
     display: flex;
     flex-direction: column;
