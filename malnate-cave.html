@@ -35,7 +35,8 @@
         /* Testo in grassetto per i concetti chiave */
         .key-concept {
             font-weight: bold;
-            }
+            
+        }
 
        
 /* Il contenitore si fa carico delle proporzioni (in questo caso circa 4:3 o un 1:1 ammorbidito) */
@@ -50,12 +51,12 @@
 
 /* L'iframe si adatta al millimetro al suo contenitore, eliminando gli spazi neri vuoti
 			QUESTE QUI NON SERVONO PIU' - Eliminato l'IFRAME */
-mio-iframe-interno {
+.mio-iframe-interno {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    height:100%;
+    height: 100%;
     border: none;
 }
 
@@ -80,7 +81,7 @@ mio-iframe-interno {
 		<!-- Contenitore per centrare e distanziare  -->
 <!-- Contenitore nativo per il video: massima compatibilità desktop e mobile -->
 <div class="video-wrapper">
-    <video class="mio-iframe-interno" controls preload="metadata" playsinline >
+    <video class="mio-iframe-interno" controls preload="metadata" playsinline style="width: 100%; height: 600px;">
         <source src="immagini/cave-molera.mp4" type="video/mp4">
         Il tuo browser non supporta la riproduzione di questo video.
     </video>
