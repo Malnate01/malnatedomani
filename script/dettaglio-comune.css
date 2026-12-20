@@ -1,10 +1,10 @@
 /* ==========================================================
-   DETTAGLIO COMUNE - STILE PAGINE DI DETTAGLIO E OVERLAY
+   MALNATE.DOMANI 5 - DETTAGLIO-COMUNE.CSS (Versione Dedicata)
    ========================================================== */
 
 .schermata-amministrazione {
     min-height: 100vh;
-    padding: 120px 20px 60px;
+    padding: 120px 20px 60px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -23,14 +23,15 @@
 
 .pulsante-ritorno {
     display: inline-block;
-    color: #ffffff;
-    text-decoration: none;
+    color: #ffffff !important;
+    text-decoration: none !important;
     font-size: 14px;
     font-weight: 500;
     background-color: rgba(0, 0, 0, 0.4);
     padding: 8px 18px;
     border-radius: 4px;
     transition: background-color 0.2s, transform 0.2s;
+    align-self: center;
 }
 
 .pulsante-ritorno:hover {
@@ -38,9 +39,9 @@
     transform: translateY(-1px);
 }
 
-/* Sezioni argomenti gestite via JS */
+/* Controllo visibilità argomenti dinamici gestiti via JS */
 .blocco-argomento-dinamico {
-    display: none;
+    display: none; 
     width: 100%;
     max-width: 1100px;
 }
@@ -65,11 +66,13 @@
     text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
-/* GRIGLIA GEOMETRICA E SCHEDE */
+/* GRIGLIA GEOMETRICA */
 .grafo-connessioni {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 30px;
+    grid-gap: 30px;
+    justify-content: center;
+    align-items: center;
     margin-bottom: 50px;
     width: 100%;
 }
@@ -78,16 +81,16 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 25px 22px;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
     text-align: center;
     min-height: 200px;
-    padding: 25px 22px;
-    background-color: rgba(0, 0, 0, 0.2);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 8px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
-    cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+    justify-content: center;
 }
 
 .nodo-politico:hover {
@@ -98,7 +101,7 @@
 
 .nodo-politico.attivo {
     border-color: #28a745;
-    background-color: rgba(30, 30, 30, 0.95);
+    background-color: rgba(30, 30, 30, 0.95) !important;
     box-shadow: 0 6px 20px rgba(40, 167, 69, 0.25);
 }
 
@@ -117,55 +120,51 @@
 
 .nodo-dettaglio {
     font-size: 13px;
+    font-weight: 400;
     color: #cbd5e1;
 }
 
-/* OVERLAY A TUTTO SCHERMO */
+/* STRUTTURA OVERLAY DI DETTAGLIO CIVICO */
 .sovrapposizione-overlay {
     position: fixed;
-    inset: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
     background-color: rgba(0, 0, 0, 0.85);
     z-index: 2500;
-    overflow-y: auto;
+    display: block; 
+    overflow-y: auto; 
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.5s ease-in-out;
 }
 
-.sovrapposizione-overlay.attivo {
-    opacity: 1;
-    pointer-events: auto;
-}
-
 .overlay-finestra {
     width: 100%;
     min-height: 100vh;
-    background-color: rgba(102, 102, 102, 0.95);
+    background-color: rgba(102, 102, 102, 0.95) !important; 
     padding: 40px 20px;
     box-sizing: border-box;
     transform: translateY(-100%);
     transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-.sovrapposizione-overlay.attivo .overlay-finestra {
-    transform: translateY(0);
-}
-
 .overlay-corpo {
     width: 100%;
-    max-width: 850px;
-    margin: 0 auto;
+    max-width: 850px; 
+    margin: 0 auto;   
 }
 
 .overlay-barra-superiore {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 20px;
     width: 100%;
     border-bottom: 2px solid rgba(40, 167, 69, 0.5);
     padding-bottom: 15px;
     margin-bottom: 30px;
+    gap: 20px;
 }
 
 .overlay-finestra h2 {
@@ -185,6 +184,7 @@
     cursor: pointer;
     line-height: 0.7;
     padding: 0;
+    margin: 0;
     transition: color 0.3s ease, transform 0.3s ease;
 }
 
@@ -193,47 +193,88 @@
     transform: scale(1.1);
 }
 
-/* CONTENITORE IFRAME (HTML, PDF, MP4) */
+/* CLASSI DI ATTIVAZIONE */
+.sovrapposizione-overlay.attivo {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.sovrapposizione-overlay.attivo .overlay-finestra {
+    transform: translateY(0);
+}
+
+/* ========================= NUOVE (AGGIORNATE STILE MALNATE) ========================= */
+
+/* Stile per i testi interni degli overlay (senza iframe) */
+.testo-interno-overlay {
+    padding: 30px 35px;
+    overflow-y: auto;
+    text-align: left;
+    color: #f0f0f0;
+    font-size: 16px;
+    line-height: 1.65;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(45, 45, 45, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.testo-interno-overlay h3 {
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    border-bottom: 2px solid #28a745;
+}
+
+.testo-interno-overlay p,
+.testo-interno-overlay .focus-text {
+    color: #e6e6e6;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.testo-interno-overlay ul,
+.testo-interno-overlay .punti-chiave {
+    color: #e6e6e6;
+    padding-left: 22px;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.testo-interno-overlay li {
+    margin-bottom: 12px;
+}
+
+.testo-interno-overlay strong {
+    color: #ffffff;
+}
+
+/* ========================= FINE NUOVE ============================ */
+
 .box-media {
     width: 100%;
-    text-align: center;
+    box-sizing: border-box;
 }
 
 .box-media iframe {
     width: 100%;
-    height: 550px;
+    height: 550px; 
     display: block;
-    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 8px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-    background-color: #3d3d3d; /* Evita lampi bianchi durante il caricamento */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background-color: #ffffff;
     box-sizing: border-box;
 }
 
-.focus-text {
-    font-size: 16px;
-    line-height: 1.6;
-    margin-top: 25px;
-    color: #eeeeee;
-}
-
-.link-pdf-esterno {
-    color: #28a745;
-    text-decoration: none;
-    font-weight: 600;
-    border-bottom: 1px dashed #28a745;
-    transition: color 0.2s, border-color 0.2s;
-}
-
-.link-pdf-esterno:hover {
-    color: #ffffff;
-    border-bottom-color: #ffffff;
-}
-
-/* RESPONSIVE SMARTPHONE */
 @media (max-width: 768px) {
     .overlay-finestra { padding: 30px 15px; }
     .overlay-finestra h2 { font-size: 22px; }
+    .testo-interno-overlay { padding: 20px; }
     .box-media iframe { height: 400px; }
-    .focus-text { font-size: 14px; }
 }
