@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="it">
+<!-- Questa pagina si apre all'interno di un IFRAME dalla pagina dettaglio-malnate.html (scelta "Mappa e Frazioni") -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mappa e Frazioni - Malnate.domani</title>
+    <style>
+        body {
+            font-size: 15px;
+            background-color: rgba(0, 0, 0, 0.65);
+            color: #ffffff;
+            margin: 0;
+            padding: 15px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 22px;
+            border-bottom: 2px solid #28a745;
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        h1 span {
+            font-size: 14px;
+            font-weight: normal;
+            display: block;
+            margin-top: 5px;
+            color: #cccccc;
+        }
+
+        h2 {
+            font-size: 17px;
+            color: #ffffff;
+            margin-top: 28px;
+            margin-bottom: 15px;
+            border-left: 3px solid #28a745;
+            padding-left: 10px;
+        }
+
+        .focus-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: #dddddd;
+        }
+
+        /* Contenitore per l'immagine della mappa */
+        .mappa-box {
+            width: 100%;
+            margin: 20px 0 28px 0;
+            text-align: center;
+        }
+
+        .mappa-box img {
+            width: 100%;
+            max-width: 780px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .mappa-didascalia {
+            font-size: 13px;
+            color: #cccccc;
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        /* Lista principale con icone */
+        .lista-storia {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .lista-storia li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .elemento-visivo {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            font-size: 1.2rem;
+            margin-top: 2px;
+        }
+
+        .testo-paragrafo {
+            margin: 0;
+            flex: 1;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TITOLO PRINCIPALE -->
+    <h1>
+        IL TERRITORIO E I BORGHI DI MALNATE
+        <span>Geografia del Comune, Frazioni Storiche e Nuclei Rurali</span>
+    </h1>
+
+    <p class="focus-text">
+        Esteso su una superficie di 8,79 km² a 355 metri s.l.m. tra i corsi dei torrenti Lanza e Bevera e del fiume Olona, il territorio di Malnate si articola attorno al nucleo centrale e a un mosaico di frazioni storiche e località immerse tra pianori collinari e fondovalle.
+    </p>
+
+    <!-- RIQUADRO MAPPA (aggiorna il nome del file in src="..." quando avrai salvato la mappa definitiva) -->
+    <div class="mappa-box">
+        <img src="immagini/mappa-frazioni.png" alt="Mappa territoriale di Malnate e delle sue frazioni">
+        <div class="mappa-didascalia">Panoramica territoriale con il capoluogo, le frazioni principali e i nuclei storici lungo le valli dell'Olona e del Lanza.</div>
+    </div>
+
+    <!-- SEZIONE 1: FRAZIONI PRINCIPALI -->
+    <h2>Frazioni principali</h2>
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo">🏛️</span>
+            <p class="testo-paragrafo">
+                <strong>Gurone:</strong> Posta sul versante occidentale verso la valle dell'Olona, ha una lunga storia autonoma: fu Comune indipendente fino al Regio Decreto del 12 agosto 1927 (con effetto dal 4 gennaio 1928), quando venne ufficialmente aggregata a Malnate. Conserva una forte identità comunitaria attorno alla chiesa parrocchiale di San Lorenzo e al nucleo rurale sottostante.
+            </p>
+        </li>
+
+        <li>
+            <span class="elemento-visivo">🏘️</span>
+            <p class="testo-paragrafo">
+                <strong>Rovera:</strong> Situata nella fascia nord-occidentale al confine con Varese (Bizzozero), si sviluppa lungo l'asse storico di collegamento verso il capoluogo. Il suo cuore storico ruota attorno alla seicentesca Chiesa di San Carlo, eretta per volere di Carlo Borromeo sul sito dell'antica cappella di San Gemolo.
+            </p>
+        </li>
+
+        <li>
+            <span class="elemento-visivo">🌳</span>
+            <p class="testo-paragrafo">
+                <strong>San Salvatore:</strong> Adagiata sull'ampio pianoro meridionale verso Vedano Olona e Binago, rappresenta la frazione più popolosa e residenziale del territorio. Dotata di scuole, servizi e parrocchia autonoma (SS. Trinità, istituita nel 1956), unisce la vocazione residenziale a vaste aree agricole e boschive.
+            </p>
+        </li>
+
+        <li>
+            <span class="elemento-visivo">🏭</span>
+            <p class="testo-paragrafo">
+                <strong>Folla:</strong> Collocata nel fondovalle del fiume Olona ai piedi del centro abitato, prende il nome dagli antichi opifici e folloni mossi dalla forza motrice dell'acqua. È stata il fulcro della prima industrializzazione malnatese dell'Ottocento, sede storica dello storico cotonificio e delle grandi filature di fondovalle.
+            </p>
+        </li>
+    </ul>
+
+    <!-- SEZIONE 2: ALTRE FRAZIONI E LOCALITÀ -->
+    <h2>Altre frazioni e località</h2>
+    <ul class="lista-storia">
+        <li>
+            <span class="elemento-visivo">🌾</span>
+            <p class="testo-paragrafo">
+                <strong>Baraggia:</strong> Località collinare posta a nord del centro cittadino lungo il margine che digrada verso la valle del Lanza. Il toponimo richiama le antiche brughiere e terre incolte dell'altopiano lombardo, oggi trasformate in un quieto quartiere residenziale affacciato sul verde del parco.
+            </p>
+        </li>
+
+        <li>
+            <span class="elemento-visivo">🌲</span>
+            <p class="testo-paragrafo">
+                <strong>Rogoredo:</strong> Nucleo situato nella porzione nord-orientale del territorio comunale, in direzione di Cantello e Rodero. Il nome deriva dagli antichi boschi di rovere che caratterizzavano quest'area di confine tra il pianoro malnatese e le colline comasche.
+            </p>
+        </li>
+
+        <li>
+            <span class="elemento-visivo">💧</span>
+            <p class="testo-paragrafo">
+                <strong>Valle:</strong> Località sviluppata lungo il fondovalle del torrente Lanza, storicamente legata ai percorsi rurali, alle attività estrattive delle cave di pietra molera e ai collegamenti tra le due sponde del corso d'acqua.
+            </p>
+        </li>
+
+        <li>
+            <span class="elemento-visivo">⚙️</span>
+            <p class="testo-paragrafo">
+                <strong>Mulini di Gurone:</strong> Suggestivo nucleo storico adagiato sulla riva sinistra del fiume Olona, ai piedi del borgo di Gurone. Documentato fin dal XVI secolo, conserva la chiesetta settecentesca di Sant'Anna, gli edifici degli antichi mulini ad acqua e l'area naturalistica intorno alla diga di laminazione dell'Olona.
+            </p>
+        </li>
+    </ul>
+
+</body>
+</html>
